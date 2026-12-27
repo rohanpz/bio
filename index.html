@@ -1,799 +1,153 @@
-<!DOCTYPE html>
-<!--[if lt IE 9 ]><html class="no-js oldie" lang="en"> <![endif]-->
-<!--[if IE 9 ]><html class="no-js oldie ie9" lang="en"> <![endif]-->
-<!--[if (gte IE 9)|!(IE)]><!-->
-<html class="no-js" lang="en">
-<!--<![endif]-->
-
+<!doctype html>
+<html lang="en">
 <head>
-
-    <!--- basic page needs
-    ================================================== -->
-    <meta charset="utf-8">
-    <title>Namaste</title>
-    <meta name="description" content="">
-    <meta name="author" content="">
-
-    <!-- mobile specific metas
-    ================================================== -->
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <!-- CSS
-    ================================================== -->
-    <link rel="stylesheet" href="css/base.css">
-    <link rel="stylesheet" href="css/vendor.css">
-    <link rel="stylesheet" href="css/main.css">
-
-    <!-- script
-    ================================================== -->
-    <script src="js/modernizr.js"></script>
-    <script src="js/pace.min.js"></script>
-
-    <!-- favicons
-    ================================================== -->
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Rohan Prajapati — Master of Information Systems graduate with a focus on data analytics, web development and digital solutions. Explore selected projects, experience and skills.">
+<meta name="theme-color" content="#142c34">
+<title>Rohan Prajapati | Information Systems & Analytics</title>
+<style>
+:root{--ink:#142c34;--muted:#53666a;--paper:#f6f5ef;--white:#fff;--line:#d9dfda;--accent:#1d705e;--mint:#d5eadc;--clay:#bc6845;--dark:#102b33;--shadow:0 18px 45px #1c3b3420;--radius:22px;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:16px;line-height:1.65}img{display:block;width:100%;height:auto}button,select,a{font:inherit}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}button{cursor:pointer}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #d48a5d;outline-offset:4px}::selection{background:var(--mint);color:var(--ink)}.wrap{max-width:var(--max);margin:auto;width:calc(100% - 72px)}.eyebrow{font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.13em;color:var(--accent)}.small{font-size:.92rem;color:var(--muted)}h1,h2,h3,p{margin-top:0}h1,h2{line-height:1.08;letter-spacing:-.045em}h1{font-size:clamp(3.1rem,6vw,6rem);margin:0 0 20px;font-weight:750}h2{font-size:clamp(2rem,4vw,3.65rem);margin-bottom:15px;font-weight:720}h3{line-height:1.25;letter-spacing:-.02em;font-size:1.34rem;margin-bottom:10px}.section{padding:92px 0}.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:32px;margin-bottom:36px}.section-head>p{max-width:440px;margin:0;color:var(--muted)}.skip{position:fixed;z-index:20;left:12px;top:-70px;background:var(--ink);color:white;padding:12px}.skip:focus{top:12px}
+.header{position:sticky;top:0;z-index:10;background:#f6f5eff2;backdrop-filter:blur(16px);border-bottom:1px solid #d9dfda;min-height:74px}.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-weight:700;letter-spacing:-.025em}.logo{color:white;background:var(--dark);border-radius:11px;display:grid;place-items:center;width:43px;height:43px;font-weight:800;font-size:1.16rem;line-height:1}.brand small{display:block;font-size:.72rem;letter-spacing:.02em;color:var(--muted);font-weight:500;line-height:1.4}.nav-links{display:flex;align-items:center;gap:27px;font-size:.94rem;font-weight:600;color:var(--muted)}.nav-links a:hover{color:var(--ink);text-decoration:none}.nav-links .nav-cta{padding:10px 17px;background:var(--ink);border-radius:8px;color:white}.nav-links .nav-cta:hover{background:var(--accent);color:white}.menu-toggle{display:none;color:var(--ink);border:1px solid var(--line);background:none;border-radius:9px;padding:7px 12px}
+.hero{padding:78px 0 70px;position:relative;overflow:hidden}.hero::before{content:"";position:absolute;inset:0;z-index:-1;background-image:radial-gradient(#cdd8cc 1px,transparent 1px);background-size:22px 22px;mask-image:linear-gradient(90deg,transparent 40%,black 100%);opacity:.55}.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:70px}.hero-kicker{display:flex;gap:12px;align-items:center;margin-bottom:24px}.hero-kicker:before{content:"";width:32px;height:2px;background:var(--accent)}.hero h1 span{color:var(--accent)}.hero-role{font-size:1.15rem;font-weight:680;color:var(--ink);margin-bottom:16px;line-height:1.5}.hero-copy{max-width:550px;font-size:1.12rem;color:var(--muted);margin-bottom:28px}.actions{display:flex;flex-wrap:wrap;gap:12px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid transparent;border-radius:9px;padding:12px 20px;font-weight:680;min-height:48px;line-height:1.25}.btn:hover{text-decoration:none;transform:translateY(-1px)}.btn.primary{background:var(--accent);color:white}.btn.primary:hover{background:#165746}.btn.secondary{background:transparent;border-color:#aebbb4;color:var(--ink)}.btn.secondary:hover{background:var(--white)}
+.hero-media{position:relative;padding:12px 12px 0 0}.photo-frame{position:relative;aspect-ratio:4/4.25;border-radius:32px 32px 6px 32px;overflow:hidden;background:var(--mint);box-shadow:var(--shadow);border:1px solid #c4cec6}.photo-frame img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}.photo-frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 72%,#122b3342);pointer-events:none}.hero-stamp{position:absolute;bottom:24px;right:0;background:var(--ink);color:white;border-radius:14px;padding:14px 18px;box-shadow:0 8px 25px #132e3340;font-size:.9rem}.hero-stamp strong{display:block;font-size:1.02rem}.hero-stamp span{color:#d4e5df}.identity-strip{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:64px;padding:22px 0;gap:25px}.identity-strip strong{display:block;font-size:1.1rem}.identity-strip span{color:var(--muted);font-size:.92rem}
+#projects{background:white}.filters{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}.filter{background:white;border:1px solid var(--line);border-radius:99px;padding:8px 15px;color:var(--muted);font-size:.91rem;font-weight:640}.filter[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}.projects-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.project{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:white;display:flex;flex-direction:column;min-width:0;transition:box-shadow .2s,transform .2s}.project:hover{box-shadow:0 9px 25px #183b3215;transform:translateY(-2px)}.project[hidden]{display:none}.project-visual{height:188px;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:24px;position:relative}.project-visual.analytics{background:#dce9df}.project-visual.software{background:#dfebed}.project-visual.database{background:#f0e4d6}.project-visual.ux{background:#e6e4f0}.preview{display:block;width:min(90%,360px);height:145px;border-radius:11px;box-shadow:0 14px 32px #20373526;background:#fff;border:1px solid #ffffff75;padding:12px}.mock-label{font-size:.66rem;font-weight:700;letter-spacing:.05em;color:#516366;margin-bottom:8px}.mock-windows{display:grid;grid-template-columns:1.45fr 1fr;gap:8px}.mock-panel{border:1px solid #dce5df;border-radius:6px;background:#f9faf7;padding:10px;height:85px;display:flex;flex-direction:column;justify-content:flex-end}.bars{height:52px;display:flex;gap:7px;align-items:flex-end}.bars i{border-radius:3px 3px 0 0;flex:1;background:#679a83}.bars i:nth-child(even){background:#1d705e}.mock-rings{border-radius:50%;width:54px;height:54px;margin:auto;background:conic-gradient(#237963 0 40%,#97c4a3 40% 73%,#f4c58b 73%);display:grid;place-items:center}.mock-rings::after{content:"";width:31px;height:31px;border-radius:50%;background:#f9faf7}.mock-row{height:7px;background:#e2e9e4;border-radius:3px;margin:7px 0}.mock-row:first-child{width:70%}.mock-row:nth-child(2){width:90%}.mock-row:nth-child(3){width:55%}.mock-title{height:12px;width:90px;background:#b6d2c8;border-radius:3px;margin-bottom:12px}.code-panel{width:min(90%,340px);border-radius:12px;background:#213f48;color:#dcece9;box-shadow:0 13px 30px #12303b28;padding:16px 20px;font-family:ui-monospace,monospace;font-size:.77rem;line-height:1.6}.code-panel b{color:#abd7b8;font-weight:500}.code-panel em{font-style:normal;color:#efc6a5}.code-panel span{display:block}.schema{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;flex-wrap:nowrap}.mini-table{border:1px solid #fff;background:#fff;box-shadow:0 8px 20px #715c3530;border-radius:8px;min-width:92px;max-width:130px;flex:1;padding:0 0 9px;overflow:hidden;color:#5a4838;font-size:.7rem}.mini-table strong{display:block;background:#84563b;color:white;padding:7px 9px}.mini-table span{display:block;padding:3px 9px}.schema-link{width:17px;height:2px;background:#ab886a;flex:none}.phone{width:104px;height:160px;background:white;border:5px solid #2e3d46;border-radius:19px;box-shadow:0 9px 28px #443b5830;padding:9px 6px}.phone-screen{font-size:.62rem;text-align:left;height:100%;color:#4a4562;overflow:hidden}.phone-screen strong{font-size:.64rem}.phone-top{height:8px;width:35px;margin:0 auto 9px;border-radius:9px;background:#2e3d46}.phone-task{height:20px;border-radius:4px;background:#eeedf8;margin-top:6px;padding:5px;font-size:.57rem}.phone-task:nth-child(2){background:#d9e4f3}.phone-stack{display:flex;align-items:center;justify-content:center;gap:16px;transform:rotate(-3deg)}.phone-stack .phone:last-child{transform:translateY(10px) rotate(8deg)}.project-content{padding:25px;display:flex;flex-direction:column;flex:1}.project-meta{font-size:.77rem;letter-spacing:.075em;color:var(--accent);font-weight:750;text-transform:uppercase;margin:0 0 8px}.project h3{font-size:1.38rem}.project p{color:var(--muted);margin-bottom:16px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 18px}.tag{background:#f0f4f1;border:1px solid #dce7df;color:#355d50;border-radius:5px;padding:3px 9px;font-size:.8rem;font-weight:600}.project details{border-top:1px solid var(--line);padding-top:13px;margin-top:auto}.project summary{font-size:.91rem;color:var(--accent);font-weight:700;cursor:pointer}.project details ul{margin-bottom:0;padding-left:22px;color:var(--muted);font-size:.94rem}.project details[open] summary{margin-bottom:8px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:68px}.about-copy p{color:var(--muted);font-size:1.08rem}.about-copy .lead{font-size:1.22rem;font-weight:650;color:var(--ink)}.skill-list{display:grid;gap:18px}.skill-group{background:white;border:1px solid var(--line);border-radius:12px;padding:22px}.skill-group h3{font-size:1.03rem;margin-bottom:10px}.skill-group .tags{margin:0}.journey{background:var(--dark);color:#f4f5ef}.journey .eyebrow{color:#a9d4be}.journey .section-head>p{color:#c9d7d3}.timeline-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px}.timeline-heading{font-size:1.15rem;color:#a9d4be;margin-bottom:22px}.timeline{border-left:1px solid #ffffff40;padding-left:22px}.timeline-item{position:relative;padding-bottom:24px}.timeline-item:last-child{padding-bottom:0}.timeline-item::before{position:absolute;content:"";width:11px;height:11px;left:-28px;top:8px;box-shadow:0 0 0 4px var(--dark);border-radius:50%;background:#add6bf}.timeline-item .date{color:#bdd3ca;font-size:.82rem;font-weight:650}.timeline-item h3{font-size:1.2rem;margin:5px 0}.timeline-item p{color:#c1d0cb;margin:5px 0 0;font-size:.96rem}.timeline-item .institution{color:white;font-weight:600}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:19px}.gallery-item{display:block;min-width:0;text-align:left;border:0;background:white;border-radius:13px;overflow:hidden;box-shadow:0 4px 14px #1c3b3410}.gallery-item:hover{text-decoration:none;box-shadow:0 9px 20px #1c3b3420}.gallery-item img{height:190px;object-fit:cover;transition:transform .25s;background:var(--mint)}.gallery-item:hover img{transform:scale(1.025)}.gallery-caption{padding:12px 15px}.gallery-caption strong{display:block;font-size:1rem;line-height:1.4}.gallery-caption span{color:var(--muted);font-size:.88rem}.videos{margin-top:28px;padding:24px;background:#e6eee6;border-radius:15px;display:flex;justify-content:space-between;align-items:center;gap:20px}.videos h3{font-size:1.1rem;margin-bottom:5px}.videos p{margin:0;color:var(--muted);font-size:.94rem}.video-links{display:flex;flex-wrap:wrap;gap:8px}.video-links a{background:#fff;padding:8px 12px;border:1px solid #cfdbd1;border-radius:8px;font-size:.9rem;font-weight:600}.contact{background:white}.contact-panel{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;background:#dbece1;border-radius:28px;padding:52px}.contact-panel .eyebrow{margin-bottom:10px}.contact-panel h2{font-size:clamp(2rem,4vw,3.6rem);margin-bottom:16px}.contact-panel p{color:#35564e;margin-bottom:0;max-width:440px}.contact-links{display:grid;gap:10px}.contact-link{display:flex;align-items:center;justify-content:space-between;gap:20px;background:white;border:1px solid #c8dcd0;border-radius:12px;padding:15px 18px;font-weight:700}.contact-link:hover{text-decoration:none;border-color:var(--accent)}.contact-link span{font-size:.85rem;color:var(--muted);font-weight:500;overflow-wrap:anywhere}.footer{background:white;padding:25px 0 32px;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}.footer .wrap{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer a{font-weight:650;color:var(--ink)}
+dialog{border:0;border-radius:16px;max-width:min(90vw,1000px);width:max-content;padding:0;background:#121e22;color:white;box-shadow:0 15px 50px #0005;overflow:hidden}dialog::backdrop{background:#08161dce}dialog img{max-height:75vh;max-width:90vw;width:auto;object-fit:contain}dialog .lightbox-bar{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px 18px}.close{background:#fff0;color:white;border:1px solid #ffffff70;border-radius:8px;padding:5px 12px}.no-js{display:none}
+@media(max-width:1000px){.wrap{width:calc(100% - 48px)}.hero-grid{gap:35px}.nav-links{gap:18px}.hero{padding-top:55px}.identity-strip{margin-top:44px}.about-grid{gap:30px}.gallery-item img{height:170px}.contact-panel{padding:38px;gap:30px}}
+@media(max-width:760px){html{scroll-padding-top:66px}.wrap{width:calc(100% - 36px)}.header,.nav{min-height:66px;height:66px}.menu-toggle{display:block}.brand small{display:none}.nav-links{display:none;position:absolute;left:0;right:0;top:66px;background:var(--paper);padding:16px 18px 24px;flex-direction:column;align-items:stretch;gap:8px;border-bottom:1px solid var(--line);box-shadow:0 15px 20px #132b3315}.nav-links.open{display:flex}.nav-links a{padding:9px 12px}.nav-links .nav-cta{align-self:flex-start}.hero{padding:42px 0}.hero-grid{grid-template-columns:1fr;gap:23px}.hero-kicker{margin-bottom:16px}.hero h1{font-size:clamp(3rem,11vw,5rem)}.hero-role{font-size:1rem}.hero-copy{font-size:1.05rem}.hero-media{max-width:440px;margin:auto;width:100%}.photo-frame{aspect-ratio:5/4}.hero-stamp{bottom:14px}.identity-strip{gap:14px;grid-template-columns:1fr;padding:18px 0;margin-top:35px}.identity-strip>div{display:flex;gap:8px;flex-wrap:wrap;align-items:baseline}.identity-strip strong{font-size:.99rem}.section{padding:62px 0}.section-head{display:block;margin-bottom:26px}.section-head>p{margin-top:13px}.projects-grid,.about-grid,.timeline-grid,.contact-panel{grid-template-columns:1fr}.projects-grid{gap:18px}.project-content{padding:20px}.timeline-grid{gap:34px}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.gallery-item img{height:135px}.gallery-caption{padding:10px}.gallery-caption strong{font-size:.94rem}.videos{display:block;padding:18px}.video-links{margin-top:12px}.contact-panel{padding:26px;gap:24px}.contact-link{padding:14px;align-items:flex-start;flex-direction:column;gap:3px}.contact-link:after{display:none}.footer .wrap{display:block}.footer .wrap a{display:inline-block;margin-top:10px}}
+@media(max-width:390px){.wrap{width:calc(100% - 30px)}.gallery-grid{grid-template-columns:1fr}.gallery-item img{height:190px}.schema{gap:6px}.schema-link{width:9px}.mini-table{min-width:78px}.project-visual{padding:15px}.btn{width:100%}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
 </head>
-
-<body id="top">
-
-    <!-- header
-    ================================================== -->
-    <header class="s-header">
-
-        <!-- <div class="header-logo">
-            <a class="site-logo" href="index.html"><img src="images/logo.png" alt="Homepage"></a>
-        </div> -->
-
-        <nav class="header-nav-wrap">
-            <ul class="header-nav">
-                <li class="current"><a class="smoothscroll"  href="#home" title="home">Home</a></li>
-                <li><a class="smoothscroll"  href="#about" title="about">About</a></li>
-                <li><a class="smoothscroll"  href="#works" title="works">MY Photography</a></li>
-
-                <li><a class="smoothscroll"  href="#video" title="works">MY VIDEOS</a></li>
-                
-                <li><a class="smoothscroll"  href="#contact" title="contact">Contact</a></li>
-            </ul>
-        </nav>
-
-        <a class="header-menu-toggle" href="#0"><span>Menu</span></a>
-
-    </header> <!-- end s-header -->
-
-
-   <!-- home
-   ================================================== -->
-   <section id="home" class="s-home page-hero target-section" data-parallax="scroll" data-image-src="images/my-pic.jpg" data-natural-width=3000 data-natural-height=2000 data-position-y=center>
-
-        <div class="overlay"></div>
-        <div class="shadow-overlay"></div>
-
-        <div class="home-content">
-
-            <div class="row home-content__main">
-
-                <h3>Namaste</h3>
-
-                <h1>
-                    I am Rohan Prajapati. <br>
-                    
-                    BIT Graduate @ Federation University
-                </h1>
-
-                <div class="home-content__buttons">
-                   
-                    <a href="#about" class="smoothscroll btn btn--stroke">
-                        More About Me
-                    </a>
-                </div>
-
-                <div class="home-content__scroll">
-                    <a href="#about" class="scroll-link smoothscroll">
-                        <span>Scroll Down</span>
-                    </a>
-                </div>
-
-            </div>
-
-        </div> <!-- end home-content -->
-
-        <ul class="home-social">
-            <li>
-                <a href="https://www.facebook.com/123Rohanpz"><i class="im im-facebook" aria-hidden="true"></i><span>Facebook</span></a>
-            </li>
-            <li>
-                <a href="#"><i class="im im-twitter" aria-hidden="true"></i><span>Twiiter</span></a>
-            </li>
-            <li>
-                <a href="#"><i class="im im-instagram" aria-hidden="true"></i><span>Instagram</span></a>
-            </li>
-            
-           
-        </ul> 
-        <!-- end home-social -->
-
-    </section> <!-- end s-home -->
-
-
-    <!-- about
-    ================================================== -->
-    <section id="about" class="s-about target-section">
-        
-        <div class="row narrow section-intro has-bottom-sep">
-            <div class="col-full text-center">
-                <h3>About</h3>
-                <h1>More About Me</h1>
-                <p class="lead">An enthusiastic and hardworking graduate from Federation University with a Bachelor of Information Technology. Currently seeking an opportunity in an IT related role to apply my academic knowledge and skills. I possess good knowledge of Java, HTML5, CSS3, PHP and Microsoft Office which I learned during my university studies whilst completing university assignments and projects. I also offer good communication skills which I gained as a Retail Assistant for 2 years where I was involved in face to face interactions with customers.</p>
-            </div>
-        </div>
-
-        <div class="row about-content">
-
-            <div class="col-six tab-full left">
-                <h3>MY EDUCATION</h3>
-
-                <p><b>Master's in information System</b><br>
-                    KOI Institute <p>
-                <p><b>Bachelor’s in information technology</b><br>
-                    Federation University <p>     
-                    <p><b>Diploma in Computing</b><br>'
-                    SIBT (Macquaire University)</p>
-                    <p><b>A level</b><br>
-                    Kastamandap Academy</p>
-                    <p><b>High School</b><br>
-                    AVM High School</p>
-               
-            </div>
-
-            <div class="col-six tab-full right">
-                <h3>I've Got Some skills.</h3>
-
-                <ul class="skill-bars">
-                    <li>
-                    <!-- <div class="progress percent90"><span>90%</span></div> -->
-                    <strong>HTML5</strong>
-                    </li>
-                    <li>
-                    <!-- <div class="progress percent85"><span>85%</span></div> -->
-                    <strong>CSS3</strong>
-                    </li>
-                    <li>
-                    <!-- <div class="progress percent70"><span>70%</span></div> -->
-                    <strong>Javascript</strong>
-                    </li>
-                    <li>
-                    <!-- <div class="progress percent95"><span>95%</span></div> -->
-                    <strong>PHP</strong>
-                    </li>
-                     <li>
-                    <!-- <div class="progress percent75"><span>75%</span></div> -->
-                    <strong>IT Support</strong>
-                    </li>   
-                    <li>
-                    <!-- <div class="progress percent90"><span>90%</span></div> -->
-                    <strong>Network Configuration</strong>
-                    </li>   
-                </ul>
-            </div>
-
-        </div> <!-- end about-content -->
-
-        <div class="row about-content about-content--buttons">
-
-            <div class="col-six tab-full left">
-                <a href="Resume Rohan.pdf" class="btn btn--primary full-width">Download My CV</a>
-            </div>
-
-            <div class="col-six tab-full left">
-                <a href="https://www.linkedin.com/in/rohan-prajapati-2497b2125/" class="btn btn--primary full-width">My LinkedIn Page</a>
-            </div>
-            
-
-        </div> <!-- end about-content buttons -->
-
-        <div class="row about-content about-content--timeline">
-
-            <div class="col-full text-center">
-                <h3>My Work Experience.</h3>
-            </div>
-
-            <div class="col-six tab-full left">
-                <div class="timeline">
-
-                    <div class="timeline__block">
-                        <div class="timeline__bullet"></div>
-                        <div class="timeline__header">
-                            <p class="timeline__timeframe">Nov 2020 - Feb 2021</p>
-                            <h3>KC Infotech</h3>
-                            <h5>IT Support and Network Administrator</h5>
-                        </div>
-                        <div class="timeline__desc">
-                            <p>Learned the Key skills about the hardware component as well as Network configuration of clients<br>
-                            Learned other skill as well like how to effectively install servers and how to trobleshoot any problem in the system</p>
-                        </div>
-                    </div> <!-- end timeline__block -->
-
-                    <div class="timeline__block">
-                        <div class="timeline__bullet"></div>
-                        <div class="timeline__header">
-                            <p class="timeline__timeframe">Nov 2018 - Present</p>
-                            <h3>Retail Assistant</h3>
-                            <h5>7-Eleven Haymarket, Sydney, Australia</h5>
-                        </div>
-                        <div class="timeline__desc">	
-                            <p>Demonstrating strong communication skills by interacting with all customers on a daily basis<br>
-                            and Displaying an extraordinary level of patience by handling 2-3 ill-tempered customers per shift</p>
-                        </div>
-                    </div> <!-- end timeline__block -->
-
-                </div> <!-- end timeline -->
-            </div> <!-- end left -->
-
-            <div class="col-six tab-full right">
-                <div class="timeline">
-
-                    <div class="timeline__block">
-                        <div class="timeline__bullet"></div>
-                        <div class="timeline__header">
-                            <p class="timeline__timeframe">July 2020 - Present</p>
-                            <h3>HOME</h3>
-                            <h5>Some Webdesigning skill</h5>
-                        </div>
-                        <div class="timeline__desc">
-                            <p>Learned some web designing skills like HTML5, CSS3, Javascript and Bootstrap to make beatiful website in my spare time<br>
-                                Example this website</p>
-                        </div>
-                    </div> <!-- end timeline__block -->
-
-                    <!-- <div class="timeline__block">
-                        <div class="timeline__bullet"></div>
-                        <div class="timeline__header">
-                            <p class="timeline__timeframe">July 2011 - June 2012</p>
-                            <h3>Epic Design Agency</h3>
-                            <h5>Web Designer</h5>
-                        </div>
-                        <div class="timeline__desc">
-                            <p>Lorem ipsum Occaecat do esse ex et dolor culpa nisi ex in magna consectetur nisi cupidatat laboris esse eiusmod deserunt aute do quis velit esse sed Ut proident cupidatat nulla esse cillum laborum occaecat nostrud sit dolor incididunt amet est occaecat nisi incididunt.</p>
-                        </div> -->
-                   <!-- </div> --> <!-- end timeline__block -->
-
-                </div> <!-- end timeline -->
-            </div> <!-- end right -->
-
-        </div> <!-- end about-content timeline -->
-
-    </section> <!-- end about -->
-    
-
-    <!-- works
-    ================================================== -->
-    <section id="works" class="s-works target-section">
-
-        <div class="row narrow section-intro has-bottom-sep">
-            <div class="col-full">
-                <h3>My Photography</h3>
-                <h1>See My Latest Photography.</h1>
-                
-                <p class="lead"><h2>"EVERY PICTURE TELLS A STORY"</h2>These are some of the pictures I took</p>
-            </div>
-        </div>
-
-        <div class="row masonry-wrap">
-            <div class="masonry">
-
-                <div class="masonry__brick">
-                    <div class="item-folio">
-
-                        <div class="item-folio__thumb">
-                            <a href="images/portfolio/gallery/Oreo.jpg" class="thumb-link" title="Oreo" data-size="3024x4032">
-                                <img src="images/portfolio/Oreo.jpg" 
-                                     srcset="images/portfolio/Oreo.jpg 1x, images/portfolio/Oreo.jpg 2x" alt=""> 
-                                <span class="shadow-overlay"></span>
-                            </a>
-                        </div>
-
-                        <div class="item-folio__text">
-                            <h3 class="item-folio__title">
-                                Oreo
-                            </h3>
-                            <p class="item-folio__cat">
-                                Location : Strathfield
-                            </p>
-                        </div>
-
-                        
-
-                        <div class="item-folio__caption">
-                            <p>A very cute cat. I was always a dog person but this cat really changed my view about the cat. Now I am a cat person.haha </p>
-                        </div>
-
-                    </div> <!-- end item-folio -->
-                </div> <!-- end masonry__brick -->
-
-                <div class="masonry__brick">
-                    <div class="item-folio">
-
-                        <div class="item-folio__thumb">
-                            <a href="images/portfolio/gallery/8fig.jpg" class="thumb-link" title="8figure" data-size="3024x4032">
-                                <img src="images/portfolio/8fig.jpg" 
-                                     srcset="images/portfolio/8fig.jpg 1x, images/portfolio/8fig.jpg 2x" alt="">
-                                <span class="shadow-overlay"></span>
-                            </a>
-                        </div>
-
-                        <div class="item-folio__text">
-                            <h3 class="item-folio__title">
-                                8 Figure Pool
-                            </h3>
-                            <p class="item-folio__cat">
-                                Location: Lilyvale
-                            </p>
-                        </div>
-
-                     
-
-                        <div class="item-folio__caption">
-                            <p>Very intersting location with a breathtaking view but had to struggle a lot to get there.</p>
-                        </div>
-
-                    </div> <!-- end item-folio -->
-                </div> <!-- end masonry__brick -->
-
-                <div class="masonry__brick">
-                    <div class="item-folio">
-
-                        <div class="item-folio__thumb">
-                            <a href="images/portfolio/gallery/Home.jpg" class="thumb-link" data-size="3024x4032">
-                                <img src="images/portfolio/Home.jpg" 
-                                     srcset="images/portfolio/Home.jpg 1x, images/portfolio/Home.jpg 2x" alt="">
-                                <span class="shadow-overlay"></span>
-                            </a>
-                        </div>
-
-                        <div class="item-folio__text">
-                            <h3 class="item-folio__title">
-                                Home
-                            </h3>
-                            <p class="item-folio__cat">
-                                Location: Strathfield
-                            </p>
-                        </div>
-
-                       
-
-                        <span class="item-folio__caption">
-                            <p>Home is where you are. It was taken near my home around 3 am with the beatiful view of morning clouds</p>
-                        </span>
-
-                    </div> <!-- end item-folio -->
-                </div> <!-- end masonry__brick -->
-
-                <div class="masonry__brick">
-                    <div class="item-folio">
-
-                        <div class="item-folio__thumb">
-                            <a href="images/portfolio/gallery/Patan.jpg" class="thumb-link" data-size="3024x4032">
-                                <img src="images/portfolio/Patan.jpg"
-                                     srcset="images/portfolio/Patan.jpg 1x, images/portfolio/Patan.jpg 2x" alt="">
-                                <span class="shadow-overlay"></span>
-                            </a>
-                        </div>
-
-                        <div class="item-folio__text">
-                            <h3 class="item-folio__title">
-                               Patan Durbar Square
-                            </h3>
-                            <p class="item-folio__cat">
-                                Location: Patan
-                            </p>
-                        </div>
-
-                       
-
-                        <span class="item-folio__caption">
-                            <p>A breathtaking view from my friend house when I was return to Nepal for a short while</p>
-                        </span>
-
-                    </div> <!-- end item-folio -->
-                </div> <!-- end masonry__brick -->
-
-                <div class="masonry__brick">
-                    <div class="item-folio">
-
-                        <div class="item-folio__thumb">
-                            <a href="images/portfolio/gallery/Singa.jpg" class="thumb-link" data-size="3024x4032">
-                                <img src="images/portfolio/Singa.jpg"
-                                     srcset="images/portfolio/Singa.jpg 1x, images/portfolio/Singa.jpg 2x" alt="">
-                                <span class="shadow-overlay"></span>
-                            </a>
-                        </div>
-
-                        <div class="item-folio__text">
-                            <h3 class="item-folio__title">
-                                Singapore view
-                            </h3>
-                            <p class="item-folio__cat">
-                                Location: Singapore
-                            </p>
-                        </div>
-
-                      
-
-                        <span class="item-folio__caption">
-                            <p>Amazing view when I was in transit coming back to Australia from Nepal. Was very hot place.</p>
-                        </span>
-
-                    </div> <!-- end item-folio -->
-                </div> <!-- end masonry__brick -->
-
-                <div class="masonry__brick">
-                    <div class="item-folio">
-
-                        <div class="item-folio__thumb">
-                            <a href="images/portfolio/gallery/Swayambhunath.jpg" class="thumb-link" data-size="3024x4032">
-                                <img src="images/portfolio/Swayambhunath.jpg"
-                                     srcset="images/portfolio/Swayambhunath.jpg 1x, images/portfolio/Swayambhunath.jpg 2x" alt="">
-                                <span class="shadow-overlay"></span>
-                            </a>
-                        </div>
-
-                        <div class="item-folio__text">
-                            <h3 class="item-folio__title">
-                                Swayambhunath Temple
-                            </h3>
-                            <p class="item-folio__cat">
-                                Location: Kathmandu
-                            </p>
-                        </div>
-
-                       
-
-                        <span class="item-folio__caption">
-                            <p>Picture I took when I visited to Nepal for short while. It is the place where my dad and me used to go for morning walk most days</p>
-                        </span>
-
-                    </div> <!-- end item-folio -->
-                </div> <!-- end masonry__brick -->
-
-                
-
-               
-
-                       
-
-                   
-
-               
-
-                       
-
-    </section> 
-    
-    <!-- end works -->
-
-    <!-- <div class="row half-bottom">
-
-        <center><p class="leads"><h2 class="leads">"SOME VIDEOS I TOOK ON MY JOURNEY"</h2></p></center>
-
-
-        <div class="col-six tab-full">
-
-            <div class="video-container">
-                <iframe width="420" height="315" src="https://www.youtube.com/embed/KWJMXG7omwA">
-                </iframe>
-            </div>
-
-            <div class="video-container">
-                <iframe width="420" height="315" src="https://www.youtube.com/embed/vhclEIOhMXk">
-                </iframe>
-            </div>
-
-        </div>
-
-
-        <div class="col-six tab-full">
-
-            
-
-            <div class="video-container">
-              <center><h2 class="leads">8 figure pool</h2></center>
-            </div>
-
-            <div class="video-container">
-                center><h2 class="leads">8 figure pool</h2></center>
-                <iframe width="420" height="315" src="https://www.youtube.com/embed/vhclEIOhMXk">
-                </iframe>
-            </div>
-
-            
-
-        </div>
-
-        
-
-
-      
-    </div> 
- -->
-
-
-    <!-- testimonials
-    ================================================== -->
-    <section id="video">
-    <div class="s-testimonials">
-
-        <div class="overlay"></div>
-
-        <div class="row testimonials-header">
-            <div class="col-full">
-                <h1 class="h02">"SOME VIDEOS I TOOK ON MY JOURNEY"</h1>
-            </div>
-        </div>
-
-        <div class="row testimonials">
-
-            <div class="col-full testimonials__slider">
-
-                <div class="testimonials__slide">
-                    <div class="video-container">
-                        <iframe width="420" height="315" src="https://www.youtube.com/embed/KWJMXG7omwA">
-                        </iframe>
-                    </div>
-                    <p>VIEW IN 8 FIGURE POOL<br>
-                     Very interesting place but had to walk a lot</p>
-                    
-                </div>
-
-                <div class="testimonials__slide">
-                    <div class="video-container">
-                        <iframe width="420" height="315" src="https://www.youtube.com/embed/vhclEIOhMXk">
-                        </iframe>
-                    </div>
-                    <p>HAYMARKET STREET TIMELAPSE <br>
-                    SHot this during on my work in 7 Eleven Capitol Sqaure </p>
-                   
-                </div>
-
-                <div class="testimonials__slide">
-                    
-                        <div class="video-container">
-                            <iframe width="420" height="315" src="https://www.youtube.com/embed/aPzIeV9CDHU">
-                            </iframe>
-                        </div>
-                    <p>VIEW OF BURWOOD PARK <br>
-                    Shot during one of my morning walk which I never went after a week</p>
-                    
-                </div>
-                
-          </div> <!-- end testimonials__slider -->
-
-        </div> <!-- end testimonials -->
-
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header class="header">
+  <nav class="nav wrap" aria-label="Main navigation">
+    <a class="brand" href="#home"><span class="logo">RP</span><span>Rohan Prajapati<small>Personal portfolio</small></span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <div class="nav-links" id="nav-links">
+      <a href="#projects">Projects</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#photography">Photography</a><a class="nav-cta" href="#contact">Contact</a>
     </div>
-    
-    </section>
-    <!-- end s-testimonials -->
-
-
-   
-    
-    
-
-
-    <!-- s-stats
-    ================================================== -->
-    <!-- <section id="stats" class="s-stats">
-        <div class="row block-1-4 block-tab-1-2 block-mob-full stats">
-
-            <div class="col-block stats__col ">
-                <div class="stats__count">
-                    128
-                </div>
-                <h4>Awards Received</h4>
-            </div>
-            <div class="col-block stats__col">
-                <div class="stats__count">
-                    1500
-                </div>
-                <h4>Cups of Coffee</h4>
-            </div>
-            <div class="col-block stats__col stats__col--highlight">
-                <div class="stats__upsign">
-                    <a href="#"><i class="im im-arrow-up" aria-hidden="true"></i></a>
-                </div>
-                <div class="stats__count">
-                    110
-                </div>
-                <h4>Projects Completed</h4>
-            </div>
-            <div class="col-block stats__col">
-                <div class="stats__count">
-                    101
-                </div>
-                <h4>Happy Clients</h4> 
-            </div>
-
-        </div> -->
-   <!-- </section>--> <!-- end s-stats -->
-
-
-    <!-- s-stats
-    ================================================== -->
-    <section id="contact" class="s-contact target-section">
-
-        <div class="overlay"></div>
-
-        <div class="row narrow section-intro">
-            <div class="col-full">
-                <h3>Contact</h3>
-                <h1>Say Hello.</h1>
-                
-                
-            </div>
-        </div>
-
-        <div class="row contact__main">
-            <!-- <div class="col-eight tab-full contact__form"> -->
-                <!-- <form name="contactForm" id="contactForm" method="post" action="">
-                    <fieldset>
-    
-                    <div class="form-field">
-                        <input name="contactName" type="text" id="contactName" placeholder="Name" value="" minlength="2" required="" aria-required="true" class="full-width">
-                    </div>
-                    <div class="form-field">
-                        <input name="contactEmail" type="email" id="contactEmail" placeholder="Email" value="" required="" aria-required="true" class="full-width">
-                    </div>
-                    <div class="form-field">
-                        <input name="contactSubject" type="text" id="contactSubject" placeholder="Subject" value="" class="full-width">
-                    </div>
-                    <div class="form-field">
-                        <textarea name="contactMessage" id="contactMessage" placeholder="message" rows="10" cols="50" required="" aria-required="true" class="full-width"></textarea>
-                    </div>
-                    <div class="form-field">
-                        <button class="full-width btn--primary">Submit</button>
-                        <div class="submit-loader">
-                            <div class="text-loader">Sending...</div>
-                            <div class="s-loader">
-                                <div class="bounce1"></div>
-                                <div class="bounce2"></div>
-                                <div class="bounce3"></div>
-                            </div>
-                        </div>
-                    </div> -->
-    
-                    <!-- </fieldset>
-                </form> -->
-
-                
-                        
-            <!-- </div> -->
-            <div><center>
-                <h4 class="h06">Phone</h4>
-                <p>
-                Mobile: +61 434 610 507<br>
-               
-                </p>
-
-                <h4 class="h06">Email</h4>
-                <p>rohanps95@gmail.com<br>
-              
-                </p>
-
-                <h4 class="h06">Address</h4>
-                <p>
-                Unit 11 38 Albert Road<br>
-                Strathfield, NSW<br>
-                2135<br>
-                Australia
-                </p>
-            </div>
-        </center>
-
-        </div>
-
-    </section> <!-- end s-contact -->
-
-
-    <!-- footer
-    ================================================== -->
-    <footer>
-        <div class="row">
-            <div class="col-full">
-
-                <!-- <div class="footer-logo">
-                    <a class="footer-site-logo" href="#0"><img src="images/logo.png" alt="Homepage"></a>
-                </div> -->
-
-                <ul class="footer-social">
-                    <li><a href="https://www.facebook.com/123Rohanpz">
-                        <i class="im im-facebook" aria-hidden="true"></i>
-                        <span>Facebook</span>
-                    </a></li>
-                    <li><a href="#0">
-                        <i class="im im-twitter" aria-hidden="true"></i>
-                        <span>Twitter</span>
-                    </a></li>
-                    <li><a href="#0">
-                        <i class="im im-instagram" aria-hidden="true"></i>
-                        <span>Instagram</span>
-                    </a></li>
-                   
-                </ul>
-                    
-            </div>
-        </div>
-
-        <div class="row footer-bottom">
-
-            <div class="col-twelve">
-                <div class="copyright">
-                    <span>© Copyright ROhan 2021</span> 
-                    <span>Design by <a href="#">Rohan</a></span>	
-                </div>
-
-                <div class="go-top">
-                <a class="smoothscroll" title="Back to Top" href="#top"><i class="im im-arrow-up" aria-hidden="true"></i></a>
-                </div>
-            </div>
-
-        </div> <!-- end footer-bottom -->
-
-    </footer> <!-- end footer -->
-
-
-    <!-- photoswipe background
-    ================================================== -->
-    <div aria-hidden="true" class="pswp" role="dialog" tabindex="-1">
-
-        <div class="pswp__bg"></div>
-        <div class="pswp__scroll-wrap">
-
-            <div class="pswp__container">
-                <div class="pswp__item"></div>
-                <div class="pswp__item"></div>
-                <div class="pswp__item"></div>
-            </div>
-
-            <div class="pswp__ui pswp__ui--hidden">
-                <div class="pswp__top-bar">
-                    <div class="pswp__counter"></div><button class="pswp__button pswp__button--close" title="Close (Esc)"></button> <button class="pswp__button pswp__button--share" title=
-                    "Share"></button> <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button> <button class="pswp__button pswp__button--zoom" title=
-                    "Zoom in/out"></button>
-                    <div class="pswp__preloader">
-                        <div class="pswp__preloader__icn">
-                            <div class="pswp__preloader__cut">
-                                <div class="pswp__preloader__donut"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
-                    <div class="pswp__share-tooltip"></div>
-                </div><button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)"></button> <button class="pswp__button pswp__button--arrow--right" title=
-                "Next (arrow right)"></button>
-                <div class="pswp__caption">
-                    <div class="pswp__caption__center"></div>
-                </div>
-            </div>
-
-        </div>
-
-    </div><!-- end photoSwipe background -->
-
-    <div id="preloader">
-        <div id="loader"></div>
+  </nav>
+</header>
+<main id="main">
+<section class="hero" id="home">
+ <div class="wrap">
+  <div class="hero-grid">
+   <div>
+    <div class="eyebrow hero-kicker">Namaste &bull; Hello</div>
+    <h1>Hi, I'm <span>Rohan.</span></h1>
+    <div class="hero-role">Information Systems · Data Analytics · Web Development</div>
+    <p class="hero-copy">I am a Master of Information Systems graduate with a focus on turning information into insight and ideas into useful digital experiences. My background spans IT, analytics, software projects and customer-facing work.</p>
+    <div class="actions"><a class="btn primary" href="#projects">Explore my work</a><a class="btn secondary" href="Rohan_Prajapati_CV.pdf" download>Download CV</a><a class="btn secondary" href="https://www.linkedin.com/in/rohan-prajapati-2497b2125/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a></div>
+   </div>
+   <div class="hero-media">
+    <div class="photo-frame"><img src="images/my-pic.jpg" alt="Rohan Prajapati" fetchpriority="high"></div>
+   </div>
+  </div>
+  <div class="identity-strip">
+   <div><strong>Data &amp; business insight</strong><span>Power BI, Excel and SQL</span></div>
+   <div><strong>Digital solutions</strong><span>Python, web and UX projects</span></div>
+   <div><strong>IT foundations</strong><span>Support, networks and systems</span></div>
+  </div>
+ </div>
+</section>
+<section class="section" id="projects">
+ <div class="wrap">
+  <div class="section-head"><div><p class="eyebrow">Selected work</p><h2>Projects I've built.</h2></div><p>A selection of academic and practical projects that show how I approach data, systems and digital design.</p></div>
+  <div class="filters" aria-label="Filter projects">
+   <button class="filter" data-filter="all" aria-pressed="true">All projects</button>
+   <button class="filter" data-filter="analytics" aria-pressed="false">Analytics</button>
+   <button class="filter" data-filter="software" aria-pressed="false">Development</button>
+   <button class="filter" data-filter="ux" aria-pressed="false">UX design</button>
+  </div>
+  <div class="projects-grid" id="project-list">
+   <article class="project" data-category="analytics">
+    <div class="project-visual analytics" role="img" aria-label="Illustrative dashboard mockup, not actual project data">
+      <div class="preview" aria-hidden="true"><div class="mock-label">CUSTOMER INSIGHTS DASHBOARD</div><div class="mock-windows"><div class="mock-panel"><div class="bars"><i style="height:30%"></i><i style="height:57%"></i><i style="height:45%"></i><i style="height:83%"></i><i style="height:66%"></i><i style="height:95%"></i></div></div><div class="mock-panel"><div class="mock-rings"></div></div></div></div>
     </div>
-
-
-    <!-- Java Script
-    ================================================== -->
-    <script src="js/jquery-3.2.1.min.js"></script>
-    <script src="js/plugins.js"></script>
-    <script src="js/main.js"></script>
-
+    <div class="project-content"><p class="project-meta">2026 industry capstone · Distinction · Team leader</p><h3>Customer and Market Insights Dashboard</h3><p>Led a three-member team delivering a six-page Power BI dashboard and analytical report, exploring 779,425 cleaned retail transactions across 41 countries.</p><div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Data visualisation</span><span class="tag">Trello</span></div><details><summary>Project details</summary><ul><li>Analysed the public Online Retail II dataset covering 5,878 customers and 4,631 products.</li><li>Developed the Executive Summary dashboard, interactive navigation, filters and slicers.</li><li>Led team coordination, testing and final report refinement.</li><li>Collected usability feedback: all six respondents rated navigation easy or very easy.</li></ul></details></div>
+   </article>
+   <article class="project" data-category="software">
+    <div class="project-visual software" role="img" aria-label="Illustrative Python application code">
+      <div class="code-panel" aria-hidden="true"><span><b>class</b> StoreManagementSystem:</span><span>&nbsp;&nbsp;<b>def</b> process_transaction(self):</span><span>&nbsp;&nbsp;&nbsp;&nbsp;<em># Inventory and loyalty</em></span><span>&nbsp;&nbsp;&nbsp;&nbsp;self.update_stock()</span><span>&nbsp;&nbsp;&nbsp;&nbsp;self.generate_receipt()</span></div>
+    </div>
+    <div class="project-content"><p class="project-meta">Academic team project · Development</p><h3>Smart Grocery Store System</h3><p>Worked on a Python-based store management application covering products, transactions, inventory and loyalty points.</p><div class="tags"><span class="tag">Python</span><span class="tag">Tkinter</span><span class="tag">OOP</span></div><details><summary>Project details</summary><ul><li>Product and customer management.</li><li>Transactions, returns, points and sales reports.</li><li>Desktop interface and test documentation.</li></ul></details></div>
+   </article>
+   <article class="project" data-category="analytics software">
+    <div class="project-visual database" role="img" aria-label="Illustrative relational database schema">
+      <div class="schema" aria-hidden="true"><div class="mini-table"><strong>Product</strong><span>Product_ID</span><span>Name</span><span>Category_ID</span></div><div class="schema-link"></div><div class="mini-table"><strong>SaleItem</strong><span>Sale_ID</span><span>Product_ID</span><span>Quantity</span></div><div class="schema-link"></div><div class="mini-table"><strong>Sale</strong><span>Sale_ID</span><span>Customer_ID</span><span>Date</span></div></div>
+    </div>
+    <div class="project-content"><p class="project-meta">Academic project · Database design</p><h3>Retail Inventory Management</h3><p>Designed a relational database for managing products, suppliers, warehouse stock and customer sales.</p><div class="tags"><span class="tag">SQL</span><span class="tag">ERD</span><span class="tag">3NF</span><span class="tag">Database design</span></div><details><summary>Project details</summary><ul><li>Identified business rules and designed entity relationships.</li><li>Developed a normalised relational schema.</li><li>Created SQL tables and sample queries.</li></ul></details></div>
+   </article>
+   <article class="project" data-category="ux">
+    <div class="project-visual ux" role="img" aria-label="Illustrative student task and progress app phone mockups">
+      <div class="phone-stack" aria-hidden="true"><div class="phone"><div class="phone-screen"><div class="phone-top"></div><strong>My tasks</strong><div class="phone-task">Assignment</div><div class="phone-task">Study plan</div><div class="phone-task">Calendar</div></div></div><div class="phone"><div class="phone-screen"><div class="phone-top"></div><strong>My progress</strong><div class="mock-row"></div><div class="mock-row"></div><div class="mock-row"></div><div class="phone-task">This week</div></div></div></div>
+    </div>
+    <div class="project-content"><p class="project-meta">Academic team project · UX</p><h3>EdTrack Student Planner</h3><p>A student-focused mobile app concept for managing tasks, deadlines, calendars and academic progress.</p><div class="tags"><span class="tag">Figma</span><span class="tag">UX research</span><span class="tag">Prototyping</span></div><details><summary>Project details</summary><ul><li>Developed user needs and functional requirements.</li><li>Produced wireframes and a high-fidelity prototype as a team.</li><li>Considered accessibility, privacy and usability.</li></ul></details></div>
+   </article>
+  </div>
+  <p class="small" style="margin:20px 0 0">Project visuals are illustrative mockups, not screenshots or actual results.</p>
+ </div>
+</section>
+<section class="section" id="about">
+ <div class="wrap about-grid">
+  <div class="about-copy"><p class="eyebrow">About me</p><h2>Technology with a practical mindset.</h2><p class="lead">I'm a Master of Information Systems graduate (October 2026) and Bachelor of IT graduate with a strong focus on analytics and digital transformation.</p><p>I bring together technical problem-solving, academic project experience and the communication skills gained through working with customers. I am especially interested in using technology to make business processes clearer, smarter and more efficient.</p><p>My journey started with learning to code websites. This portfolio continues that same spirit of curiosity, now with a broader focus on how technology supports real business needs.</p><div class="actions"><a class="btn secondary" href="#experience">My experience</a><a class="btn secondary" href="Rohan_Prajapati_CV.pdf" download>Download updated CV</a></div></div>
+  <div class="skill-list" aria-label="Professional skills">
+   <div class="skill-group"><h3>Data &amp; analytics</h3><div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Excel</span><span class="tag">SQL</span><span class="tag">Data visualisation</span></div></div>
+   <div class="skill-group"><h3>Development</h3><div class="tags"><span class="tag">Python</span><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">PHP</span><span class="tag">Java</span></div></div>
+   <div class="skill-group"><h3>Systems &amp; design</h3><div class="tags"><span class="tag">IT support</span><span class="tag">Network configuration</span><span class="tag">Systems analysis</span><span class="tag">Figma</span><span class="tag">UX research</span></div></div>
+  </div>
+ </div>
+</section>
+<section class="section journey" id="experience">
+ <div class="wrap">
+  <div class="section-head"><div><p class="eyebrow">My journey</p><h2>Education &amp; experience.</h2></div><p>A combination of formal IT education, practical technical experience and transferable people skills.</p></div>
+  <div class="timeline-grid">
+   <div><h3 class="timeline-heading">Education</h3><div class="timeline">
+    <div class="timeline-item"><div class="date">Oct 2024 – Oct 2026</div><h3>Master of Information Systems</h3><p class="institution">King's Own Institute (KOI), Sydney</p><p>Degree requirements completed 23 October 2026. Course GPA: 4.00/5.00; 64 credit points completed.</p><p>2 High Distinctions and 12 Distinctions across 16 subjects, including High Distinctions in Database Design and Programming Fundamentals.</p></div>
+    <div class="timeline-item"><div class="date">Nov 2016 – Aug 2019</div><h3>Bachelor of Information Technology</h3><p class="institution">Federation University Australia</p><p>Web and software development, computing and IT foundations.</p></div>
+    <div class="timeline-item"><div class="date">Oct 2015 – Oct 2016</div><h3>Diploma in Computing</h3><p class="institution">Sydney Institute of Business and Technology (SIBT)</p></div>
+   </div></div>
+   <div><h3 class="timeline-heading">Professional experience</h3><div class="timeline">
+    <div class="timeline-item"><div class="date">Nov 2020 – Feb 2021</div><h3>IT Support &amp; Network Administrator Intern</h3><p class="institution">KC Infotech</p><p>Gained hands-on experience with hardware, network configuration, server installation and troubleshooting.</p></div>
+    <div class="timeline-item"><h3>Retail &amp; customer service</h3><p>Experience at Kmart, Coles and 7-Eleven, developing stock-management, communication, teamwork, problem-solving and reliability in fast-paced environments.</p></div>
+   </div></div>
+  </div>
+ </div>
+</section>
+<section class="section" id="photography">
+ <div class="wrap">
+  <div class="section-head"><div><p class="eyebrow">Beyond technology</p><h2>Every picture tells a story.</h2></div><p>Photography has always been one of my ways of capturing places, experiences and little moments along the way.</p></div>
+  <div class="gallery-grid">
+   <a class="gallery-item" href="images/portfolio/gallery/Patan.jpg" data-caption="Patan Durbar Square — Patan, Nepal"><img loading="lazy" src="images/portfolio/Patan.jpg" alt="Patan Durbar Square" ><div class="gallery-caption"><strong>Patan Durbar Square</strong><span>Patan, Nepal</span></div></a>
+   <a class="gallery-item" href="images/portfolio/gallery/8fig.jpg" data-caption="8 Figure Pool — Lilyvale, Australia"><img loading="lazy" src="images/portfolio/8fig.jpg" alt="8 Figure Pool"><div class="gallery-caption"><strong>8 Figure Pool</strong><span>Lilyvale, Australia</span></div></a>
+   <a class="gallery-item" href="images/portfolio/gallery/Swayambhunath.jpg" data-caption="Swayambhunath — Kathmandu, Nepal"><img loading="lazy" src="images/portfolio/Swayambhunath.jpg" alt="Swayambhunath Temple"><div class="gallery-caption"><strong>Swayambhunath</strong><span>Kathmandu, Nepal</span></div></a>
+   <a class="gallery-item" href="images/portfolio/gallery/Singa.jpg" data-caption="Singapore View — Singapore"><img loading="lazy" src="images/portfolio/Singa.jpg" alt="Singapore view"><div class="gallery-caption"><strong>Singapore View</strong><span>Singapore</span></div></a>
+   <a class="gallery-item" href="images/portfolio/gallery/Oreo.jpg" data-caption="Oreo — Strathfield, Australia"><img loading="lazy" src="images/portfolio/Oreo.jpg" alt="Oreo"><div class="gallery-caption"><strong>Oreo</strong><span>Strathfield, Australia</span></div></a>
+   <a class="gallery-item" href="images/portfolio/gallery/Home.jpg" data-caption="Home — Strathfield, Australia"><img loading="lazy" src="images/portfolio/Home.jpg" alt="Home"><div class="gallery-caption"><strong>Home</strong><span>Strathfield, Australia</span></div></a>
+  </div>
+  <div class="videos"><div><h3>Moments in motion</h3><p>Videos from my original portfolio.</p></div><div class="video-links"><a href="https://www.youtube.com/watch?v=vhclEIOhMXk" target="_blank" rel="noopener noreferrer">Video 1</a><a href="https://www.youtube.com/watch?v=aPzIeV9CDHU" target="_blank" rel="noopener noreferrer">Video 2</a><a href="https://www.youtube.com/watch?v=KWJMXG7omwA" target="_blank" rel="noopener noreferrer">Video 3</a></div></div>
+ </div>
+</section>
+<section class="section contact" id="contact">
+ <div class="wrap"><div class="contact-panel"><div><p class="eyebrow">Let's connect</p><h2>Have an opportunity or an idea?</h2><p>I'm interested in connecting with people working in IT, information systems, analytics and digital development.</p></div><div class="contact-links"><a class="contact-link" href="mailto:rohanps95@gmail.com">Email me <span>rohanps95@gmail.com</span></a><a class="contact-link" href="https://www.linkedin.com/in/rohan-prajapati-2497b2125/" target="_blank" rel="noopener noreferrer">LinkedIn <span>Professional profile</span></a><a class="contact-link" href="https://github.com/rohanpz" target="_blank" rel="noopener noreferrer">GitHub <span>rohanpz</span></a></div></div></div>
+</section>
+</main>
+<footer class="footer"><div class="wrap"><span>© 2026 Rohan Prajapati. All photography from my original portfolio.</span><a href="#home">Back to top</a></div></footer>
+<dialog id="lightbox" aria-labelledby="lightbox-caption"><img alt="" id="lightbox-image"><div class="lightbox-bar"><span id="lightbox-caption"></span><button class="close" type="button" aria-label="Close full-size photo">Close</button></div></dialog>
+<script>
+(function(){
+ const toggle=document.querySelector('.menu-toggle'),nav=document.querySelector('.nav-links');
+ toggle.addEventListener('click',()=>{const expanded=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!expanded));nav.classList.toggle('open',!expanded);});
+ nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{toggle.setAttribute('aria-expanded','false');nav.classList.remove('open');}));
+ const filters=Array.from(document.querySelectorAll('.filter')),cards=Array.from(document.querySelectorAll('.project'));
+ filters.forEach(btn=>btn.addEventListener('click',()=>{const filter=btn.dataset.filter;filters.forEach(x=>x.setAttribute('aria-pressed',String(x===btn)));cards.forEach(card=>{card.hidden=filter!=='all'&&!card.dataset.category.split(' ').includes(filter);});}));
+ const dialog=document.querySelector('#lightbox'),image=document.querySelector('#lightbox-image'),caption=document.querySelector('#lightbox-caption');
+ if(typeof dialog.showModal==='function'){document.querySelectorAll('.gallery-item').forEach(a=>a.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();image.src=a.href;image.alt=a.querySelector('img').alt;caption.textContent=a.dataset.caption;dialog.showModal();}));dialog.querySelector('.close').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});}
+})();
+</script>
 </body>
-
-
 </html>
